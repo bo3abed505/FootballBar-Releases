@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "manifestVersion": "1.8.0",
+  "manifestVersion": "1.9.0",
   "provider": "live-telemetry",
-  "updatedAt": "2026-12-09T20:29:38Z",
+  "updatedAt": "2026-12-10T22:53:12Z",
   "routingMode": "auto",
   "cloudBaseUrl": null,
   "supportUrl": "",
@@ -27,6 +27,14 @@
     "ltcUrlTemplate": "/api/data/ltc?ltcUrl={ltcPath}",
     "playerDataUrlTemplate": "/api/data/playerData?id={playerId}",
     "playerDataFallbackUrlTemplate": "/api/playerData?id={playerId}",
+    "tvListingsUrlTemplate": "/api/data/tvlisting?matchId={matchId}&countryCode={countryCode}",
+    "tvListingsFallbackUrlTemplate": "/api/tvlisting?matchId={matchId}&countryCode={countryCode}",
+    "newsFeedUrlTemplate": "/api/worldnews?lang=en&page={page}",
+    "newsFeedFallbackUrlTemplate": "/api/data/worldnews?lang=en&page={page}",
+    "transfersUrlTemplate": "/api/data/transfers?showTop=true&page={page}",
+    "transfersFallbackUrlTemplate": "/api/data/transfers?page={page}",
+    "playerNewsUrlTemplate": "/api/data/tlnews?id={playerId}&type=player&language=en&startIndex=0",
+    "teamNewsUrlTemplate": "/api/data/tlnews?id={teamId}&type=team&language=en&startIndex=0",
     "highlightsFeedUrl": "https://www.scorebat.com/video-api/v3/"
   },
   "competitionOverrides": {
@@ -170,5 +178,191 @@
     130,
     48,
     40
-  ]
+  ],
+  "regionalCompetitionBroadcasters": {
+    "MENA": {
+      "47": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "42": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "73": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "10216": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "74": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "531": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "87": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "53": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "71": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "203": [
+        {
+          "name": "beIN SPORTS",
+          "category": "TV",
+          "url": "https://www.beinsports.com/en-mena"
+        },
+        {
+          "name": "TOD",
+          "category": "Streaming",
+          "url": "https://www.tod.tv"
+        }
+      ],
+      "55": [
+        {
+          "name": "STARZPLAY",
+          "category": "Streaming",
+          "url": "https://starzplay.com"
+        }
+      ],
+      "54": [
+        {
+          "name": "Shahid",
+          "category": "Streaming",
+          "url": "https://shahid.mbc.net"
+        },
+        {
+          "name": "MBC Action",
+          "category": "TV",
+          "url": "https://shahid.mbc.net"
+        }
+      ],
+      "536": [
+        {
+          "name": "Thmanyah",
+          "category": "Streaming",
+          "url": "https://thmanyah.com"
+        },
+        {
+          "name": "Thmanyah TV",
+          "category": "TV",
+          "url": "https://thmanyah.com"
+        }
+      ],
+      "687": [
+        {
+          "name": "Thmanyah",
+          "category": "Streaming",
+          "url": "https://thmanyah.com"
+        },
+        {
+          "name": "Thmanyah TV",
+          "category": "TV",
+          "url": "https://thmanyah.com"
+        }
+      ],
+      "541": [
+        {
+          "name": "Thmanyah",
+          "category": "Streaming",
+          "url": "https://thmanyah.com"
+        },
+        {
+          "name": "Thmanyah TV",
+          "category": "TV",
+          "url": "https://thmanyah.com"
+        }
+      ],
+      "519": [
+        {
+          "name": "ON Sport",
+          "category": "TV",
+          "url": "https://www.ontimesports.com"
+        }
+      ]
+    }
+  }
 }

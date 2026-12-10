@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.9.0 — Live Analytics, Retention Hubs & Broadcast Polish
+
+- **Unified Live Standings & Real-Time Movement:** Single always-live standings table with `LIVE` badges on active clubs, live & recent Position (`▲`/`▼`) and Points (`↑ +N` / `↓ -N`) movement pills, competition zone bars, `PointsDeduction` support, double-count protection, and zero-network table movement peeks on Taskbar Ticker & FootballBar Island.
+- **Dual-Mode Interactive Knockout Brackets (`Full Tree` & `Detailed`):** Full tournament tree (`Play-offs → R16 → QF → SF → FINAL ← SF ← QF ← R16 ← Play-offs`) fitted cleanly into one viewport with hover forward-path tracing and trophy crown, plus instant toggle to Detailed cards with `Left Path` / `Final` / `Right Path` quick jumps in Competition Hub and Match Center.
+- **News & Done-Deal Transfer Market Hub:** Top Stories and confirmed Done-Deal Transfers & Loans with contract duration pills, Club & Player Latest News inside Team Hubs & Player Profiles (with cold-cache resolution), and opt-in Done-Deal Transfer Alerts for followed teams & players.
+- **Where to Watch (Official Broadcasters Only):** Regional TV & legal streaming directory in Match Center with a `MENA` preset and official competition rights directory (`beIN SPORTS`, `TOD`, `STARZPLAY`, `Shahid`, `MBC Action`, `Thmanyah`, `ON Sport`) via OTA manifest.
+- **Native-First Fixture Difficulty Ratings (FDR):** 5-match Team Hub difficulty strip with color legend preferring native ratings with local standings & Cup fallbacks.
+- **2K Store-Studio Social Share Cards & Native Windows Share:** Opaque 2K PNG Match Summary (`1600×960`) & Player Rating (`1440×900`) cards across 3 Studio themes (`Stadium Night`, `Pitch Pulse`, `Matchday Spotlight`) with FootballBar logo lockup and native Windows Share Sheet (`Share...`) attaching caption + Microsoft Store link.
+- **Live Match Hype Meter (`1–10` + 🔥 Must-Watch Live):** Client-side live drama scoring surfaced across Schedule, Ticker hover, FootballBar Island, and Match Center with strict Spoiler-Free & Stream Sync compliance.
+- **Daily Matchday Agenda & RFC 5545 `.ics` Calendar Export:** Chronological Matchday Agenda tab + one-click standalone `.ics` export for daily agendas and club schedules.
+- **Command Palette (`Ctrl+K` / Global `Ctrl+Alt+F`):** Instant keyboard navigation indexing Matches, Teams, Competitions, Players, and Actions without leaving an open Match Center.
+- **Stability & Performance Fixes:** Match Center refocus preservation (tray click / taskbar relaunch never overwrites open Match Center), elimination of background live-ticker polling waste + `_matchDetailCache` key fix, and `CustomTickerQueueMatchIds` alert/sync parity.
+
 ## v1.8.0 — Matchday Control, Tactical Visuals & Surface Polish
 
 - **Stream Sync Delay (`0s–120s`):** Synchronizes Taskbar Ticker, FootballBar Island, Match Center details, and Windows toast alerts behind live streams with quick `-15s / +15s / Live` Pod controls and instant rolling-buffer rewind.
@@ -15,4 +28,4 @@
 
 ---
 
-See `release-notes/` for detailed release notes of earlier versions (`v1.0.1` through `v1.7.3`).
+See `release-notes/` for detailed release notes of earlier versions (`v1.0.1` through `v1.8.0`).

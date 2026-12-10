@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/bo3abed505/FootballBar-Releases)
 [![Privacy](https://img.shields.io/badge/privacy-Zero%20Data%20Collection-success?style=flat-square)](PRIVACY.md)
 
-**FootballBar** (`v1.8.0`) is a 100% standalone native C# and WinUI 3 always-dark desktop utility for **Windows 10 & Windows 11**. Follow live football directly inside your Windows taskbar, glance at a floating top-of-screen dynamic overlay that turns click-through in full-screen games, and dive into full tactical match breakdowns without keeping browser tabs open.
+**FootballBar** (`v1.9.0`) is a 100% standalone native C# and WinUI 3 always-dark desktop utility for **Windows 10 & Windows 11**. Follow live football directly inside your Windows taskbar, glance at a floating top-of-screen dynamic overlay that turns click-through in full-screen games, and dive into full tactical match breakdowns without keeping browser tabs open.
 
 *Note: For zero-breakage backwards compatibility and seamless user data preservation, the underlying binary executable and local data directory remain `FootballTray.exe` and `%LOCALAPPDATA%\FootballTray`.*
 
@@ -46,7 +46,7 @@
 
 ---
 
-## Key Features (`v1.0–v1.8.0`)
+## Key Features (`v1.0–v1.9.0`)
 
 - **Native Taskbar Ticker (Windows 10 & Windows 11)**: Docked via native Win32 XAML Island (`DesktopWindowXamlSource`) directly alongside your system tray. Displays live scores, match minutes, club crests, and preemption bursts using an always-dark WinUI 3 design—no browser tabs or heavy web shells.
 - **Ticker Scopes & Mouse-Wheel Cycling**: Hover over the taskbar score ticker or FootballBar Island and scroll your mouse wheel (`Up` = Previous, `Down` = Next) to flip between matches. Supports strictly scoped ticker modes: `FollowedLive`, `AllFollowed`, `AllLive`, and `CustomQueue`.
@@ -61,7 +61,8 @@
   - **Live Play-by-Play & VAR Feed**: Timestamped commentary with `All / Key Moments / Shots` filter pills and per-chance `xG` tags.
   - **Enriched Tactical Pulse & Penalty Shootout Strip**: Analytical narrative cards with MOTM honors, table context, 5-match form summaries, and live penalty shootout kick-by-kick strips.
   - **Dark-Mode Highlights & Goal Replays**: One-click in-app goal highlights and match replay cards integrated directly inside Match Center.
-- **Team Hubs, Competition Hubs & Player Profiles**: Browse upcoming fixtures, club form, league tables, statistical leaders, knockout brackets, and individual player stats.
+- **Team Hubs, Competition Hubs & Player Profiles**: Browse upcoming fixtures with 5-match Fixture Difficulty Ratings (`FDR`), club form, unified live "as it stands" league tables with real-time position & points movement, statistical leaders, dual-mode interactive knockout brackets (`Full Tree` & `Detailed`), and individual player stats & latest club/player news.
+- **News, Done-Deal Transfers, Matchday Agenda & `.ics` Export**: Stay current with Top Stories and confirmed Done-Deal Transfers & Loans (plus opt-in transfer alerts), plan ahead with the Daily Matchday Agenda and one-click RFC 5545 `.ics` calendar exports, check regional **Where to Watch** official broadcasters, track the **Match Hype Meter**, export crisp **2K Store-Studio Share Cards**, and jump anywhere via the **Command Palette** (`Ctrl+K` / `Ctrl+Alt+F`).
 - **Follow Player & Native Audio/Toast Alerts**: Follow specific players alongside favorite clubs and competitions with per-player alert profiles (`Use Global Settings`, `Mute All Alerts`, `Custom Alerts`), native Windows toast notifications, custom referee whistle & goal celebration audio effects, and Do Not Disturb awareness.
 - **100% Standalone Native Privacy Architecture**: Runs entirely in native C# (`.NET 10`) on your machine with encrypted HTTPS live telemetry retrieval, local preferences/cache in `%LOCALAPPDATA%\FootballTray`, zero tracking, zero ads, and zero accounts.
 
@@ -69,13 +70,13 @@
 
 ## Downloads & Distribution Formats
 
-Visit the [Official Releases Page](https://github.com/bo3abed505/FootballBar-Releases/releases/latest) to download **v1.8.0**:
+Visit the [Official Releases Page](https://github.com/bo3abed505/FootballBar-Releases/releases/latest) to download **v1.9.0**:
 
 | Package | Filename | Best For |
 | :--- | :--- | :--- |
-| **One-Click Installer** | `FootballTray-Setup-v1.8.0-win-x64.exe` | Recommended for most users. Interactive always-dark setup to `%LOCALAPPDATA%\Programs\FootballBar` with optional shortcuts and auto-start. |
-| **Portable Archive** | `FootballTray-v1.8.0-win-x64.zip` | Standalone portable edition. Extract anywhere and launch `FootballTray.exe` with zero installation. |
-| **Microsoft Store Package** | `FootballTray-v1.8.0-win-x64.msix` | Packaged Desktop Bridge container for Microsoft Partner Center and Microsoft Store distribution. |
+| **One-Click Installer** | `FootballTray-Setup-v1.9.0-win-x64.exe` | Recommended for most users. Interactive always-dark setup to `%LOCALAPPDATA%\Programs\FootballBar` with optional shortcuts and auto-start. |
+| **Portable Archive** | `FootballTray-v1.9.0-win-x64.zip` | Standalone portable edition. Extract anywhere and launch `FootballTray.exe` with zero installation. |
+| **Microsoft Store Package** | `FootballTray-v1.9.0-win-x64.msix` | Packaged Desktop Bridge container for Microsoft Partner Center and Microsoft Store distribution. |
 
 All builds are self-contained x64 packages. No separate `.NET` runtime or Windows App SDK installation is required.
 
@@ -84,13 +85,13 @@ All builds are self-contained x64 packages. No separate `.NET` runtime or Window
 ## Getting Started
 
 ### Installation via Setup Wizard
-1. Download `FootballTray-Setup-v1.8.0-win-x64.exe`.
+1. Download `FootballTray-Setup-v1.9.0-win-x64.exe`.
 2. Run the setup executable to extract FootballBar into `%LOCALAPPDATA%\Programs\FootballBar`.
 3. Choose your preferences (Desktop shortcut, Start Menu shortcut, Windows Startup).
 4. Click **Finish & Launch** to start FootballBar.
 
 ### Portable Mode
-1. Download `FootballTray-v1.8.0-win-x64.zip`.
+1. Download `FootballTray-v1.9.0-win-x64.zip`.
 2. Extract the archive into any folder of your choice.
 3. Run `FootballTray.exe`.
 
@@ -133,7 +134,7 @@ dotnet build FootballTray.sln -c Release /p:TreatWarningsAsErrors=true
 dotnet test tests/FootballTray.Client.Tests/FootballTray.Client.Tests.csproj -c Release
 
 # Package the official release bundle (produces .exe, .msix, .zip, and manifests)
-pwsh -NoProfile -ExecutionPolicy Bypass -File .\scripts\publish-release.ps1 -Version 1.8.0
+pwsh -NoProfile -ExecutionPolicy Bypass -File .\scripts\publish-release.ps1 -Version 1.9.0
 ```
 
 ---
