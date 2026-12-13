@@ -1,5 +1,22 @@
 # Changelog
 
+## v2.0.0 — Appearance Studio, Matchday Wall & Precision Audio
+
+- **Appearance Studio:** Pure OLED Black (`#000000`), Windows 11 Mica & Frosted Acrylic glass surfaces (with automatic Windows 10 fallbacks), Dynamic Club Accent with WCAG contrast clamping and followed-club priority reordering, Windows Auto Accent (`UISettings` wallpaper/system sync), curated football accent presets, full dynamic accent propagation across UI chrome and controls with fixed semantic Home/Away match colors, universal golden favorite stars, and 1:1 Midnight Dark parity.
+- **Matchday Wall (`2×2` / `3×2` Pop-Out Mini-Grid):** Always-on-top live score grid featuring a permanent followed/pinned Base Tier vs. `Auto-Fill Live` unfollowed live slot filler, automatic `2×2` → `3×2` expansion on 5+ eligible matches, drag-and-drop tile reordering, full wall awareness in `Add / Manage` with club crests and player tags, one-click `Clear Wall`, and entry points from the Matches toolbar, system tray, and Command Palette (`Ctrl+K`).
+- **Upgraded Audio Engine & Custom Goal Horns:** Volume-aware `MediaPlayer` audio engine (`0%–100%` live slider), selectable Sound Packs (`Stadium`, `Classic`, `Broadcast`, `Windows Default`) with instant previews, per-entity `SoundOverride` precedence (`Player > Team > Competition > Global`), and custom `.mp3`/`.wav`/`.m4a` goal horn uploads for followed teams and players.
+- **Pre-Match Confirmed Lineup Alerts:** Automatic confirmed starting XI notifications with followed-player status (`Starting XI` / `On the Bench` / `Not in Squad`), per-entity opt-in/mute controls, and strict duplicate/rate-limit protection.
+- **Taskbar Ticker, Floating Island & Highlights Polish:**
+  - Rebuilt Floating Island (`FootbarIslandWindow`) on pure Win32 `WS_POPUP` + `DesktopWindowXamlSource`, eliminating non-client white border artifacts and `WindowsAppRuntime 2.7.x` `SystemBackdrop` startup crashes.
+  - Dynamic content-fitted taskbar ticker width anchored tightly beside the system tray for crowded taskbars.
+  - Command Palette (`Ctrl+K`) club crests, circular player portraits, and bidirectional order-independent match search (`Team A vs Team B` or `Team B vs Team A`).
+  - Full-window 16:9 Match Highlights theater overlay with true monitor fullscreen (`AppWindowPresenterKind.FullScreen`) and seamless in-app mobile watch fallback for league-restricted YouTube clips.
+  - Per-day league accordion scoping, local kickoff window pills on league headers, live match Share Card score fix (with Spoiler-Free masking), and automatic expansion of followed players' match accordions.
+- **Reliability & Support:**
+  - Systematic Team ID collision fix eliminating cross-provider legacy ID collisions with automatic preference self-healing.
+  - Stripped upstream `Name|ID` pipe suffixes (`Egypt|10255` → `Egypt`) across search results and saved preferences.
+  - Added crash-safe inline Microsoft Store rating prompt, `"Report a Bug"` link, and voluntary `"Buy me a coffee"` (Ko-fi) support banner in Settings.
+
 ## v1.9.0 — Live Analytics, Retention Hubs & Broadcast Polish
 
 - **Unified Live Standings & Real-Time Movement:** Single always-live standings table with `LIVE` badges on active clubs, live & recent Position (`▲`/`▼`) and Points (`↑ +N` / `↓ -N`) movement pills, competition zone bars, `PointsDeduction` support, double-count protection, and zero-network table movement peeks on Taskbar Ticker & FootballBar Island.
