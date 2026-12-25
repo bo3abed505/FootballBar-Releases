@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="44" viewBox="0 0 164 44" role="img" aria-label="Get it from Microsoft">
+  <rect x="0.5" y="0.5" width="163" height="43" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <g transform="translate(12, 11)">
+    <rect x="0" y="0" width="10" height="10" fill="#F25022"/>
+    <rect x="12" y="0" width="10" height="10" fill="#7FBA00"/>
+    <rect x="0" y="12" width="10" height="10" fill="#00A4EF"/>
+    <rect x="12" y="12" width="10" height="10" fill="#FFB900"/>
+  </g>
+  <text x="44" y="16" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="0.6">GET IT FROM</text>
+  <text x="44" y="32" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">Microsoft</text>
+</svg>

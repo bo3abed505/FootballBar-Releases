@@ -7,7 +7,8 @@
 [![Privacy](https://img.shields.io/badge/privacy-Zero%20Data%20Collection-success?style=flat-square)](PRIVACY.md)
 
 <p>
-  <a href="https://ko-fi.com/footballbar"><img src="docs/assets/kofi-button.png" alt="Support FootballBar on Ko-fi" height="36" /></a>
+  <a href="https://apps.microsoft.com/detail/9MXH6LDKN9NR" target="_blank"><img src="docs/assets/ms-store-badge.svg" alt="Get it from Microsoft" height="44" /></a>
+  <a href="https://ko-fi.com/footballbar"><img src="docs/assets/kofi-button.png" alt="Support FootballBar on Ko-fi" height="44" /></a>
 </p>
 
 **FootballBar** (`v2.0.0`) is a 100% standalone native C# and WinUI 3 always-dark desktop utility for **Windows 10 & Windows 11** (now featuring **Appearance Studio** with OLED Pure Black, Windows 11 Mica/Acrylic, and Dynamic Club Accents). Follow live football directly inside your Windows taskbar, glance at a floating top-of-screen dynamic overlay or always-on-top **Matchday Wall**, and dive into full tactical match breakdowns without keeping browser tabs open.
