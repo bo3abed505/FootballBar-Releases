@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "manifestVersion": "2.1.1",
+  "manifestVersion": "2.2.0",
   "provider": "live-telemetry",
-  "updatedAt": "2026-12-27T01:31:43Z",
+  "updatedAt": "2026-12-31T21:44:49Z",
   "routingMode": "auto",
   "cloudBaseUrl": null,
   "supportUrl": "https://ko-fi.com/footballbar",
@@ -21,6 +21,7 @@
     "leagueHubFallbackUrlTemplate": "/api/leagues?id={leagueId}",
     "teamHubUrlTemplate": "/api/data/teams?id={teamId}",
     "teamHubFallbackUrlTemplate": "/api/teams?id={teamId}",
+    "fixtureDifficultyUrlTemplate": "/api/data/fixtureDifficulty?id={leagueId}",
     "searchSuggestUrlTemplate": "/api/data/search/suggest?term={term}",
     "teamLogoUrlTemplate": "/image_resources/logo/teamlogo/{teamId}.png",
     "leagueLogoUrlTemplate": "/image_resources/logo/leaguelogo/dark/{leagueId}.png",
