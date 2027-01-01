@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "manifestVersion": "2.2.0",
+  "manifestVersion": "2.2.1",
   "provider": "live-telemetry",
-  "updatedAt": "2026-12-31T21:44:49Z",
+  "updatedAt": "2027-01-01T23:40:59Z",
   "routingMode": "auto",
   "cloudBaseUrl": null,
   "supportUrl": "https://ko-fi.com/footballbar",
